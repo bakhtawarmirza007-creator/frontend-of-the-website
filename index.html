@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Capstone Frontend Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="navbar-container container">
+            <a href="#" class="nav-logo">PORTFOLIO.🚀</a>
+            
+            <div class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-item">Home</a>
+                <a href="#services" class="nav-item">Services</a>
+                <a href="#contact" class="nav-item">Contact</a>
+            </div>
+
+            <button class="hamburger" id="hamburgerMenu">
+                <span class="line"></span>
+                <span class="line"></span>
+                <span class="line"></span>
+            </button>
+        </div>
+    </nav>
+
+    <section id="home" class="slider-container">
+        <div class="slide active" style="background-color: #3b82f6;">
+            <div class="slide-content animate-fade-in">
+                <h1>Innovative Design Solutions</h1>
+                <p>Crafting beautiful, interactive frontend architectures.</p>
+            </div>
+        </div>
+        <div class="slide" style="background-color: #10b981;">
+            <div class="slide-content">
+                <h1>Seamless Responsiveness</h1>
+                <p>Perfect scaling execution across all mobile and desktop viewports.</p>
+            </div>
+        </div>
+        <div class="slide" style="background-color: #8b5cf6;">
+            <div class="slide-content">
+                <h1>Clean Semantic Code</h1>
+                <p>Harnessing production-ready best practices in pure vanilla web stacks.</p>
+            </div>
+        </div>
+
+        <button class="slider-btn prev" id="prevBtn">❮</button>
+        <button class="slider-btn next" id="nextBtn">❯</button>
+    </section>
+
+    <section id="services" class="section container animate-fade-in">
+        <h2 class="section-title">Core Capabilities</h2>
+        <p class="section-desc">
+            This final project showcases advanced UI interactions without heavy external framework weight. It implements custom responsive navigation states, translation-free carousels, and explicit data protection standards.
+        </p>
+    </section>
+
+    <section id="contact" class="section container form-section">
+        <h2 class="section-title">Get In Touch</h2>
+        
+        <div id="successMessage" class="success-box hidden">
+            🎉 Thank you! Your submission passed security validation and was sent successfully.
+        </div>
+
+        <form id="contactForm" novalidate>
+            <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" placeholder="Enter your name">
+                <span class="error-text" id="nameError"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="you@example.com">
+                <span class="error-text" id="emailError"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" rows="5" placeholder="Your message must be at least 10 characters long..."></textarea>
+                <span class="error-text" id="messageError"></span>
+            </div>
+
+            <button type="submit" class="submit-btn">Submit Message</button>
+        </form>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
